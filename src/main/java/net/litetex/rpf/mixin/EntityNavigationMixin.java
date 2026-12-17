@@ -72,7 +72,7 @@ public abstract class EntityNavigationMixin
 	}
 	
 	@ModifyConstant(
-		method = "resetStuckTimeout",
+		method = "resetTimeout",
 		constant = @Constant(doubleValue = 0.0d)
 	)
 	double modifyTimeout(final double constant)
