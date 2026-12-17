@@ -1,3 +1,6 @@
+# 1.6.0
+* Updated to 26.4
+
 # 1.5.0
 * Updated to 26.3
 
